@@ -1,0 +1,42 @@
+# ---- KiCad ----
+# Backups automáticos y archivos temporales
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*~
+_autosave-*
+\#auto_saved_files#
+
+# Locks de archivos abiertos
+~*.lck
+*.lck
+
+# Estado local de la sesión (capas visibles, zoom, etc.)
+*.kicad_prl
+fp-info-cache
+*.kicad_sym-dcm-cache
+
+# Reportes generados
+*-drc.rpt
+*-erc.rpt
+*.rpt
+
+# Salidas de fabricación (descomenta si no quieres versionarlas)
+# PCB/production/
+# PCB/gerbers/
+# *.gbr
+# *.drl
+
+# ---- Firmware (nRF Connect SDK / Zephyr) ----
+Firmware/build*/
+Firmware/**/build*/
+Firmware/.west/
+
+# ---- Editores / SO ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

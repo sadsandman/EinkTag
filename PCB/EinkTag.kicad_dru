@@ -1,0 +1,29 @@
+(version 1)
+
+# Separaciones por voltaje segun IPC-2221C Tabla 6-1.
+# Pantalla GDEH037E01: VGH/VSHx ~ +15..+20 V, VGL/VSLx ~ -15..-20 V.
+# Positivo contra negativo: 31-50 V. Alta tension contra el resto: 16-30 V.
+
+# Pistas y zonas bajo mascara (B4, 31-50 V): 0.3 mm entre rieles de signo opuesto
+(rule "HV_pos_vs_neg"
+  (layer outer)
+  (condition "(A.NetName == '*SCREEN_VGH' || A.NetName == '*SCREEN_VSH*' || A.NetName == 'Net-(D4-A)') && (B.NetName == '*SCREEN_VGL' || B.NetName == '*SCREEN_VSL*' || B.NetName == 'Net-(D2-K)')")
+  (constraint clearance (min 0.3mm)))
+
+# Pads expuestos (A7, 16-30 V): 0.25 mm entre pads de alta tension y cualquier otra red
+(rule "HV_pads_vs_other"
+  (layer outer)
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.NetName != B.NetName && (A.NetName == '*SCREEN_VGH' || A.NetName == '*SCREEN_VGL' || A.NetName == '*SCREEN_VSH*' || A.NetName == '*SCREEN_VSL*' || A.NetName == 'Net-(D4-A)' || A.NetName == 'Net-(D2-K)' || A.NetName == '*QI_1' || A.NetName == '*QI_AC1' || A.NetName == '*QI_AC2')")
+  (constraint clearance (min 0.25mm)))
+
+# Pads expuestos (A7, 31-50 V): 0.4 mm entre pads de signo opuesto
+(rule "HV_pads_pos_vs_neg"
+  (layer outer)
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && (A.NetName == '*SCREEN_VGH' || A.NetName == '*SCREEN_VSH*' || A.NetName == 'Net-(D4-A)') && (B.NetName == '*SCREEN_VGL' || B.NetName == '*SCREEN_VSL*' || B.NetName == 'Net-(D2-K)')")
+  (constraint clearance (min 0.4mm)))
+
+# Excepcion: J3 (FPC de 0.5 mm de paso) lo fija el panel. Sus pads y las pistas de salida
+# que tocan su courtyard usan la separacion general (0.2 mm) en vez de las de alta tension
+(rule "J3_FPC_pitch_exception"
+  (condition "A.memberOfFootprint('J3') || B.memberOfFootprint('J3') || A.intersectsCourtyard('J3') || B.intersectsCourtyard('J3')")
+  (constraint clearance (min 0.2mm)))

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Sadman_RF_controllers") (type "KiCad") (uri "/home/sadsandman/Documents/Tools/Kicad/footprints/Sadman_RF_controllers.pretty") (options "") (descr ""))
+)
