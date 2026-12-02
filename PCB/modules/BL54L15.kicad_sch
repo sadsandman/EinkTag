@@ -2065,10 +2065,6 @@
 		(uuid "6ee27a38-b28b-4caa-a017-067333442a0c")
 	)
 	(no_connect
-		(at 102.87 64.77)
-		(uuid "8f6bf894-fe93-4ab7-b630-62f05ef35f39")
-	)
-	(no_connect
 		(at 102.87 130.81)
 		(uuid "a95e1ae0-58d3-4981-9911-7df9eb77d7ea")
 	)
@@ -2319,6 +2315,16 @@
 			(type default)
 		)
 		(uuid "600f1212-330a-4588-82bb-76d5007e7d67")
+	)
+	(wire
+		(pts
+			(xy 102.87 64.77) (xy 111.76 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68d93e3a-d96e-4994-8d7a-1c68e6d90559")
 	)
 	(wire
 		(pts
@@ -2589,16 +2595,6 @@
 			(type default)
 		)
 		(uuid "ba0b7582-d17b-4ecd-8971-fda1703ca326")
-	)
-	(wire
-		(pts
-			(xy 102.87 128.27) (xy 111.76 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bcc26212-9d23-4fda-9ed8-1a761e9d33c8")
 	)
 	(wire
 		(pts
@@ -3000,6 +2996,17 @@
 		)
 		(uuid "edb2fb02-bf77-483a-98dd-4b842910e972")
 	)
+	(hierarchical_label "SCL"
+		(shape bidirectional)
+		(at 111.76 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "233a0a4e-1db9-412a-8907-f4b81a1faa67")
+	)
 	(hierarchical_label "BL_VCC"
 		(shape input)
 		(at 250.19 46.99 180)
@@ -3076,17 +3083,6 @@
 			(justify right)
 		)
 		(uuid "9b71b92d-5e07-458f-96a6-c84aebe0a66c")
-	)
-	(hierarchical_label "SCL"
-		(shape bidirectional)
-		(at 111.76 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ae0ed33f-ce0c-4d76-9195-26e2202149b2")
 	)
 	(hierarchical_label "BL_CS#"
 		(shape bidirectional)

@@ -2279,6 +2279,12 @@
 		(uuid "0d41d634-d3a0-411d-86a4-f4431b1b107c")
 	)
 	(junction
+		(at 53.34 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f757053-e940-479c-bccd-3d6e733cba87")
+	)
+	(junction
 		(at 116.84 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2291,10 +2297,10 @@
 		(uuid "299fc494-3492-42e4-aab7-a7e2529b0959")
 	)
 	(junction
-		(at 53.34 104.14)
+		(at 158.75 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "47919fa5-301a-4242-925b-7e5114e5b806")
+		(uuid "4f20727d-0f3b-43d8-926f-274cb5ff04da")
 	)
 	(junction
 		(at 69.85 63.5)
@@ -2333,6 +2339,12 @@
 		(uuid "a822f91f-6a7a-4185-8eed-6ac59e987e5f")
 	)
 	(junction
+		(at 158.75 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b727508f-06e5-4bf7-a479-fc84386f282d")
+	)
+	(junction
 		(at 124.46 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2343,6 +2355,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ede0b3bb-26c5-48b1-aa87-aeca23d4adcb")
+	)
+	(junction
+		(at 151.13 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "efa4cf18-73cd-414e-961c-2d79cd1d546c")
+	)
+	(junction
+		(at 151.13 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3e0d72f-5f4e-4542-a944-0c4b515082fa")
 	)
 	(wire
 		(pts
@@ -2426,6 +2450,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 101.6) (xy 53.34 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09939a49-04fd-4d32-99fa-b1d11a856ba0")
+	)
+	(wire
+		(pts
 			(xy 250.19 58.42) (xy 265.43 58.42)
 		)
 		(stroke
@@ -2473,16 +2507,6 @@
 			(type default)
 		)
 		(uuid "13d8de1f-e43b-49c1-be8d-dca7b2e22d78")
-	)
-	(wire
-		(pts
-			(xy 53.34 114.3) (xy 53.34 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15cd833b-a5c6-41bb-8666-72ad7f393eb4")
 	)
 	(wire
 		(pts
@@ -2556,6 +2580,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 63.5) (xy 158.75 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e8776e4-e33c-4b86-8534-8737cce89a7c")
+	)
+	(wire
+		(pts
 			(xy 60.96 168.91) (xy 86.36 168.91)
 		)
 		(stroke
@@ -2563,16 +2597,6 @@
 			(type default)
 		)
 		(uuid "1f544e7f-3a7f-4924-b774-2ef03f99ca59")
-	)
-	(wire
-		(pts
-			(xy 53.34 104.14) (xy 53.34 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2180bd47-2767-45e4-91fe-c0308f559787")
 	)
 	(wire
 		(pts
@@ -2633,6 +2657,16 @@
 			(type default)
 		)
 		(uuid "2b58d45a-ed3a-4e4a-8eee-522487c12b2f")
+	)
+	(wire
+		(pts
+			(xy 151.13 77.47) (xy 158.75 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cb3261c-e88a-4fa8-937e-9bc92e7c0a8f")
 	)
 	(wire
 		(pts
@@ -3013,6 +3047,16 @@
 			(type default)
 		)
 		(uuid "6cd0e871-fdf7-4bdf-b7ef-fcb5573bce09")
+	)
+	(wire
+		(pts
+			(xy 53.34 104.14) (xy 76.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d8c1bd7-cf0a-47d0-b5a8-4b8e04e5594f")
 	)
 	(wire
 		(pts
@@ -3436,6 +3480,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 46.99) (xy 158.75 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4648984-dae9-4c3d-b005-a3e3741f47fa")
+	)
+	(wire
+		(pts
 			(xy 250.19 63.5) (xy 265.43 63.5)
 		)
 		(stroke
@@ -3516,16 +3570,6 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 101.6) (xy 53.34 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b56d3fa7-234b-41ca-bf41-361d2ac6e8dd")
-	)
-	(wire
-		(pts
 			(xy 250.19 53.34) (xy 265.43 53.34)
 		)
 		(stroke
@@ -3533,6 +3577,16 @@
 			(type default)
 		)
 		(uuid "b5ab3d2c-ff2a-44b3-9223-28596430ab12")
+	)
+	(wire
+		(pts
+			(xy 158.75 36.83) (xy 158.75 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be513247-94ac-4a18-b56f-be97cfa970c8")
 	)
 	(wire
 		(pts
@@ -3803,16 +3857,6 @@
 			(type default)
 		)
 		(uuid "f5526f47-ee1f-48ae-8e03-4ffb1eafd8d5")
-	)
-	(wire
-		(pts
-			(xy 53.34 104.14) (xy 76.2 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f67aded2-d646-42e8-b0fb-ada3e97a9054")
 	)
 	(wire
 		(pts
@@ -4854,6 +4898,153 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 158.75 43.18 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "119f08c5-e1a2-4645-9208-e87354cff27f")
+		(property "Reference" "C56"
+			(at 165.1 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 165.1 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 162.86 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X5R_4V-TO-50V"
+			(at 158.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 1UF 50V X5R 0603"
+			(at 158.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 158.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number Part" "CC0603KRX5R9BB105"
+			(at 158.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Provider" "Digikey"
+			(at 158.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revisado" "REV"
+			(at 165.1 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 165.1 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "STANDARD" ""
+			(at 158.75 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4521fedd-5cc6-4537-8bf9-548ab452f5d6")
+		)
+		(pin "1"
+			(uuid "f54c6674-a980-4d12-b2f0-0696d2ae5ecf")
+		)
+		(instances
+			(project "EinkTag"
+				(path "/2dc85f90-f8bc-43bf-9d55-2cb5527c51f1/48fb9b70-904f-44fb-a064-7baa58f7bc11"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 53.34 97.79 180)
 		(unit 1)
@@ -4887,7 +5078,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 55.118 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -4945,6 +5136,16 @@
 		(property "Provider" "Digikey"
 			(at 53.34 97.79 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revisado" ""
+			(at 53.34 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5360,84 +5561,6 @@
 			(project "EinkTag"
 				(path "/2dc85f90-f8bc-43bf-9d55-2cb5527c51f1/48fb9b70-904f-44fb-a064-7baa58f7bc11"
 					(reference "C32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 53.34 115.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "27f58488-5833-47a5-93d6-ee79e5336b04")
-		(property "Reference" "#PWR044"
-			(at 53.34 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 53.34 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 53.34 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d64582b-4273-4876-a107-e47f1535f902")
-		)
-		(instances
-			(project "EinkTag"
-				(path "/2dc85f90-f8bc-43bf-9d55-2cb5527c51f1/48fb9b70-904f-44fb-a064-7baa58f7bc11"
-					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -6203,132 +6326,6 @@
 			(project "EinkTag"
 				(path "/2dc85f90-f8bc-43bf-9d55-2cb5527c51f1/48fb9b70-904f-44fb-a064-7baa58f7bc11"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 53.34 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(fields_autoplaced yes)
-		(uuid "4787df9f-a9b4-44f2-983e-291cbf9c764e")
-		(property "Reference" "C34"
-			(at 57.15 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 57.15 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 54.3052 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
-			(at 53.34 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
-			(at 53.34 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 57.15 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Number Part" "CC0603KRX7R9BB104"
-			(at 53.34 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "YAGEO"
-			(at 53.34 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Provider" "Digikey"
-			(at 53.34 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ad836772-6e20-4129-aefa-f28eed827395")
-		)
-		(pin "1"
-			(uuid "da90f49c-0566-484e-93f3-9187aebc83c7")
-		)
-		(instances
-			(project "EinkTag"
-				(path "/2dc85f90-f8bc-43bf-9d55-2cb5527c51f1/48fb9b70-904f-44fb-a064-7baa58f7bc11"
-					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -9919,7 +9916,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 101.092 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -9941,7 +9938,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 10K OHM 1% 1/16W 0402"
+		(property "Description" "RES 10K OHM 1% 1/10W 0603"
 			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9952,7 +9949,7 @@
 				)
 			)
 		)
-		(property "Number Part" "RC0402FR-0710KL"
+		(property "Number Part" "RC0603FR-0710KL"
 			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -10560,6 +10557,153 @@
 			(project "EinkTag"
 				(path "/2dc85f90-f8bc-43bf-9d55-2cb5527c51f1/48fb9b70-904f-44fb-a064-7baa58f7bc11"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 158.75 73.66 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbb696e3-0ad6-4995-85b3-ce68e609fcf1")
+		(property "Reference" "C55"
+			(at 165.1 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 165.1 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 162.86 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X5R_4V-TO-50V"
+			(at 158.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 1UF 50V X5R 0603"
+			(at 158.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 158.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Number Part" "CC0603KRX5R9BB105"
+			(at 158.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Provider" "Digikey"
+			(at 158.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Revisado" "REV"
+			(at 165.1 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 165.1 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "STANDARD" ""
+			(at 158.75 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4028ad6a-4207-4ae0-b352-5a39461a4d79")
+		)
+		(pin "1"
+			(uuid "a043b8f0-0472-4d4a-8727-b43cb9fe215d")
+		)
+		(instances
+			(project "EinkTag"
+				(path "/2dc85f90-f8bc-43bf-9d55-2cb5527c51f1/48fb9b70-904f-44fb-a064-7baa58f7bc11"
+					(reference "C55")
 					(unit 1)
 				)
 			)
